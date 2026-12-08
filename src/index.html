@@ -4,6 +4,136 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SmartStock IoT - Gestión Inteligente de Inventarios</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f1f5f9;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, #0e7490 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 64px 20px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    header p {
+      max-width: 720px;
+      margin: 0 auto 16px auto;
+      color: #e2e8f0;
+      font-size: 1.05rem;
+    }
+
+    .cta-text {
+      color: #67e8f9;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+
+    .btn-principal {
+      display: inline-block;
+      background-color: #06b6d4;
+      color: #0f172a;
+      font-weight: 700;
+      padding: 14px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-principal:hover {
+      background-color: #22d3ee;
+      transform: translateY(-2px);
+    }
+
+    main {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      background-color: #ffffff;
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    h2 {
+      color: #0f172a;
+      font-size: 1.5rem;
+      margin-bottom: 14px;
+      border-left: 4px solid #06b6d4;
+      padding-left: 12px;
+    }
+
+    .banner {
+      margin-top: 24px;
+    }
+
+    .beneficios-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+      list-style: none;
+      margin-top: 20px;
+    }
+
+    .beneficios-grid li {
+      background-color: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-top: 4px solid #0e7490;
+      border-radius: 8px;
+      padding: 20px;
+    }
+
+    .beneficios-grid strong {
+      display: block;
+      color: #0e7490;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .contacto-info {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .contacto-item {
+      background-color: #f8fafc;
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0f172a;
+      color: #94a3b8;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body>
   <header>
@@ -13,9 +143,10 @@
       (etiquetas RFID, códigos QR y telemetría ambiental), diseñada para optimizar el control de
       existencias, reducir mermas y automatizar alertas de reabastecimiento.
     </p>
-    <p>
-      <strong>¡Descubre cómo llevar la trazabilidad y eficiencia de tu almacén al siguiente nivel!</strong>
+    <p class="cta-text">
+      ¡Descubre cómo llevar la trazabilidad y eficiencia de tu almacén al siguiente nivel!
     </p>
+    <a href="#contacto" class="btn-principal">Comienza ahora</a>
   </header>
 
   <main>
@@ -27,7 +158,6 @@
         de las condiciones del almacén para que tomes decisiones basadas en datos reales al instante.
       </p>
 
-      <!-- Banner sencillo relacionado con el proyecto -->
       <div class="banner">
         <svg width="100%" height="180" viewBox="0 0 800 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Banner de monitoreo IoT en almacén">
           <rect width="800" height="180" rx="12" fill="#0f172a"/>
@@ -48,18 +178,44 @@
 
     <section id="beneficios">
       <h2>Beneficios principales</h2>
-      <ul>
+      <ul class="beneficios-grid">
         <li>
-          <strong>Visibilidad exacta de existencias:</strong> Localiza activos y lotes al instante mediante lectura RFID y códigos QR.
+          <strong>Visibilidad exacta de existencias</strong>
+          Localiza activos y lotes al instante mediante lectura RFID y códigos QR.
         </li>
         <li>
-          <strong>Reducción de mermas:</strong> Supervisa temperatura, humedad y condiciones ambientales con sensores IoT para evitar pérdidas.
+          <strong>Reducción de mermas</strong>
+          Supervisa temperatura, humedad y condiciones ambientales con sensores IoT para evitar pérdidas.
         </li>
         <li>
-          <strong>Reabastecimiento automatizado:</strong> Recibe alertas tempranas cuando el stock alcanza niveles críticos antes de quedarte sin inventario.
+          <strong>Reabastecimiento automatizado</strong>
+          Recibe alertas tempranas cuando el stock alcanza niveles críticos antes de quedarte sin inventario.
         </li>
       </ul>
     </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¿Te interesa implementar SmartStock IoT en tu almacén? Comunícate con nuestro equipo:</p>
+      <div class="contacto-info">
+        <div class="contacto-item">
+          <strong>Correo electrónico</strong>
+          contacto@smartstock-iot.example.com
+        </div>
+        <div class="contacto-item">
+          <strong>Teléfono</strong>
+          +52 618 000 0123
+        </div>
+        <div class="contacto-item">
+          <strong>Ubicación</strong>
+          Parque Industrial Tecnológico, Nave 4, Durango, Dgo.
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p>&copy; 2026 SmartStock IoT. Página promocional de proyecto académico.</p>
+  </footer>
 </body>
 </html>
